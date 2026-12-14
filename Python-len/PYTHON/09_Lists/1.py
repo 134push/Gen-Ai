@@ -1,3 +1,5 @@
+from operator import * # operator library is used for 
+
 print("=" * 50)
 print("        STUDENT LIST SYSTEM")
 print("=" * 50)

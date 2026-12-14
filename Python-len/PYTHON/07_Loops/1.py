@@ -14,8 +14,8 @@ for i in range(100):
 
 attempt = 1
 while attempt <= 3:
-    password = input("Password : ")
-    if password == "python":
+    password = input("Password: ")
+    if password.lower() == "python":
         print("Success")
         break
     attempt += 1

@@ -1,0 +1,11 @@
+# Basic Data & Math
+numpy
+pandas
+matplotlib
+
+# API & Environment
+requests
+python-dotenv
+
+# Jupyter Notebook (.ipynb)
+ipykernel
