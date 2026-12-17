@@ -17,3 +17,7 @@ hiran_4k_60fps/frames/
 .env
 insta_reels_studio/.env
 .venv/
+
+# Local learning reference (excluded from GitHub)
+Python-len/python-udemy-main/
+.DS_Store
